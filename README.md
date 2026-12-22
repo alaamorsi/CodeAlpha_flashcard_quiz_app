@@ -2,6 +2,11 @@
 
 Create your own multiple-choice quizzes and test yourself. Quizzes are saved on the device, so the app works offline and needs no account. Built with Flutter during my internship at CodeAlpha.
 
+<p>
+  <img src="docs/screenshots/home.png" width="240" alt="Home screen with buttons to take or create a quiz">
+  <img src="docs/screenshots/question.png" width="240" alt="A quiz question with three answers">
+</p>
+
 ## Features
 
 - Create a quiz with 3 to 10 questions, each with one correct and two incorrect answers
